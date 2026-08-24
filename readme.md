@@ -8,7 +8,7 @@
 
 ## 📸 Preview
 
-(assets/printscreen-home.png)
+![Preview do Zingan](assets/printscreen-home.png)
 
 ## 📖 Sobre o projeto
 
