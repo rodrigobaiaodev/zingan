@@ -8,10 +8,7 @@
 
 ## 📸 Preview
 
-<img
-            src="assets/printscreen-home.png
-            alt="Landpage"
-          />
+(assets/printscreen-home.png)
 
 ## 📖 Sobre o projeto
 
