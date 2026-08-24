@@ -1,4 +1,4 @@
-# 🎤 Zingen — Landing Page
+# 🎤 Zingan — Landing Page
 
 > "Quem canta seus males espanta" — Landing page de um app fictício de karaokê com IA, desenvolvida como projeto prático da Formação Full-Stack da Rocketseat.
 
@@ -12,10 +12,10 @@
             src="assets/printscreen-home.png
             alt="Landpage"
           />
-          
+
 ## 📖 Sobre o projeto
 
-O **Zingen** é o produto fictício de um desafio prático de front-end: uma landing page completa para um app de karaokê que usa IA para remover a voz original das músicas e avaliar a afinação de quem canta. O objetivo do projeto foi treinar a construção de uma página 100% responsiva a partir de um layout de referência, com HTML semântico, boas práticas de acessibilidade e uma arquitetura de CSS organizada por seção.
+O **Zingan** é o produto fictício de um desafio prático de front-end: uma landing page completa para um app de karaokê que usa IA para remover a voz original das músicas e avaliar a afinação de quem canta. O objetivo do projeto foi treinar a construção de uma página 100% responsiva a partir de um layout de referência, com HTML semântico, boas práticas de acessibilidade e uma arquitetura de CSS organizada por seção.
 
 ## ✨ O que a página apresenta
 
@@ -38,7 +38,7 @@ O **Zingen** é o produto fictício de um desafio prático de front-end: uma lan
 ## 📁 Estrutura do projeto
 
 ```
-zingen/
+zingan/
 ├── assets/
 │   ├── icons/
 │   ├── bg-hero-desktop.svg
@@ -69,10 +69,10 @@ O CSS foi dividido em um arquivo por seção da página, o que facilita a manute
 
 ```bash
 # Clone o repositório
-git clone <URL_DO_SEU_REPOSITORIO>
+git clone <https://github.com/rodrigobaiaodev/zingan>
 
 # Entre na pasta do projeto
-cd zingen
+cd zingan
 
 # Abra o index.html no navegador
 # ou, se tiver a extensão Live Server no VS Code:
